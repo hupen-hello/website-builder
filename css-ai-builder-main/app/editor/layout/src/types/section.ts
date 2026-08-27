@@ -101,8 +101,11 @@ export type GalleryItemData = {
 
 export type FormFieldData = {
   label: string;
-  type?: "text" | "email" | "tel" | "textarea";
+  name?: string;
+  type?: "text" | "email" | "tel" | "textarea" | "select";
   placeholder?: string;
+  options?: string;
+  readOnly?: boolean;
 };
 
 export type FaqItemData = {

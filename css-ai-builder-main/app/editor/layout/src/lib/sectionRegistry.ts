@@ -21,6 +21,7 @@ import RealEstateAwards1 from "../components/sections/awards/RealEstateAwards1";
 import RealEstateAwardPage4 from "../components/sections/awards/RealEstateAwardPage4";
 import RealEstateAwardsPage1 from "../components/sections/awards/RealEstateAwardsPage1";
 import RealEstateBlog1 from "../components/sections/blog/RealEstateBlog1";
+import RealEstateBlog5 from "../components/sections/blog/RealEstateBlog5";
 import RealEstateBlogPage1 from "../components/sections/blog/RealEstateBlogPage1";
 import RealEstateBlogPage4 from "../components/sections/blog/RealEstateBlogPage4";
 import RealEstateBlogDetailPage4 from "../components/sections/blog/RealEstateBlogDetailPage4";
@@ -108,8 +109,10 @@ import EcommerceHeader2 from "../components/sections/header/EcommerceHeader2";
 import RealEstateHeader1 from "../components/sections/header/RealEstateHeader1";
 import RealEstateHeader2 from "../components/sections/header/RealEstateHeader2";
 import RealEstateHeader4 from "../components/sections/header/RealEstateHeader4";
+import RealEstateHeader5 from "../components/sections/header/RealEstateHeader5";
 import RealEstateHighlight1 from "../components/sections/highlight/RealEstateHighlight1";
 import RealEstateLatestProject1 from "../components/sections/latest-project/RealEstateLatestProject1";
+import RealEstateLatestProject5 from "../components/sections/latest-project/RealEstateLatestProject5";
 import RealEstateProperty1 from "../components/sections/buy-a-property/RealEstateProperty1";
 import RealEstatePropertySearch1 from "../components/sections/property-search/PropertySearch1";
 import RealEstatePropertyGrid1 from "../components/sections/property-grid/PropertyGrid1";
@@ -136,6 +139,7 @@ import EcommerceProduct1 from "../components/sections/product/EcommerceProduct1"
 import EcommerceProduct2 from "../components/sections/product/EcommerceProduct2";
 import RealEstateProduct1 from "../components/sections/product/RealEstateProduct1";
 import RealEstateProduct2 from "../components/sections/product/RealEstateProduct2";
+import RealEstateProduct5 from "../components/sections/product/RealEstateProduct5";
 import SchoolProduct1 from "../components/sections/product/SchoolProduct1";
 import SchoolProduct2 from "../components/sections/product/SchoolProduct2";
 import ServicePage from "../components/sections/service/ServicePage";
@@ -177,6 +181,7 @@ import RealEstateAboutStory3 from "../components/sections/about/RealEstateAboutS
 import RealEstateAwardsListing3 from "../components/sections/awards/RealEstateAwardsListing3";
 import RealEstateBanner3 from "../components/sections/banner/RealEstateBanner3";
 import RealEstateBanner4 from "../components/sections/banner/RealEstateBanner4";
+import RealEstateBanner5 from "../components/sections/banner/RealEstateBanner5";
 import RealEstateBlogDetail3 from "../components/sections/blog/RealEstateBlogDetail3";
 import RealEstateBlogListing3 from "../components/sections/blog/RealEstateBlogListing3";
 import RealEstateCareerBenefits3 from "../components/sections/career/RealEstateCareerBenefits3";
@@ -189,6 +194,7 @@ import RealEstateContactDetails3 from "../components/sections/contact/RealEstate
 import RealEstateGalleryCollection3 from "../components/sections/gallery/RealEstateGalleryCollection3";
 import RealEstateFooter3 from "../components/sections/footer/RealEstateFooter3";
 import RealEstateFooter4 from "../components/sections/footer/RealEstateFooter4";
+import RealEstateFooter5 from "../components/sections/footer/RealEstateFooter5";
 import RealEstateTopbar3 from "../components/sections/topbar/RealEstateTopbar3";
 import RealEstateAwards3 from "../components/sections/awards/RealEstateAwards3";
 import RealEstateBlog3 from "../components/sections/blog/RealEstateBlog3";
@@ -204,13 +210,16 @@ import RealEstateFeaturedDevelopers3 from "../components/sections/featured/RealE
 import RealEstateFeaturedDevelopers4 from "../components/sections/featured/RealEstateFeaturedDevelopers4";
 import RealEstateFeatures3 from "../components/sections/features/RealEstateFeatures3";
 import RealEstateFeatures4 from "../components/sections/features/RealEstateFeatures4";
+import RealEstateFeatures5 from "../components/sections/features/RealEstateFeatures5";
 import RealEstateHighlight3 from "../components/sections/highlight/RealEstateHighlight3";
+import RealEstateHighlight5 from "../components/sections/highlight/RealEstateHighlight5";
 import RealEstateInvestmentOpportunities3 from "../components/sections/highlight/RealEstateInvestmentOpportunities3";
 import RealEstateLatestProject3 from "../components/sections/latest-project/RealEstateLatestProject3";
 import RealEstatePropertyProcess3 from "../components/sections/process/RealEstatePropertyProcess3";
 import RealEstateStats3 from "../components/sections/stats/RealEstateStats3";
 import RealEstateTestimonial3 from "../components/sections/testimonial/RealEstateTestimonial3";
 import RealEstateTestimonial4 from "../components/sections/testimonial/RealEstateTestimonial4";
+import RealEstateTestimonial5 from "../components/sections/testimonial/RealEstateTestimonial5";
 import RealEstateTestimonialPage4 from "../components/sections/testimonial/RealEstateTestimonialPage4";
 import RealEstateTeamPage4 from "../components/sections/team/RealEstateTeamPage4";
 import RealEstateTeamDetailPage4 from "../components/sections/team/RealEstateTeamDetailPage4";
@@ -279,7 +288,9 @@ const pageSourceComponents: Record<string, ComponentType<SectionProps>> = {
   RealEstateFeatured3,
   RealEstateFeatures3,
   RealEstateFeatures4,
+  RealEstateFeatures5,
   RealEstateHighlight3,
+  RealEstateHighlight5,
   RealEstateLatestProject3,
   RealEstateStats3,
   RealEstateLegalContent3,
@@ -361,10 +372,13 @@ export const sectionRegistry: Record<string, ComponentType<SectionProps>> = {
   RealEstateHeader2,
   RealEstateHeader3: RealEstateHeader2,
   RealEstateHeader4,
+  RealEstateHeader5,
   RealEstateHighlight1,
   RealEstateLatestProjects1: RealEstateLatestProject1,
   RealEstateLatestProjects2: RealEstateLatestProject1,
   RealEstateLatestProjects3: RealEstateLatestProject1,
+  RealEstateLatestProject5,
+  RealEstateLatestProjects5: RealEstateLatestProject5,
   RealEstateProperty1,
   RealEstatePropertySearch1,
   RealEstatePropertyGrid1,
@@ -401,6 +415,7 @@ export const sectionRegistry: Record<string, ComponentType<SectionProps>> = {
   RealEstateBanner2,
   RealEstateBanner3,
   RealEstateBanner4,
+  RealEstateBanner5,
   EcommerceBanner1,
   EcommerceBanner2,
   SchoolBanner1,
@@ -420,6 +435,7 @@ export const sectionRegistry: Record<string, ComponentType<SectionProps>> = {
   BusinessProduct2,
   RealEstateProduct1,
   RealEstateProduct2,
+  RealEstateProduct5,
   SchoolProduct1,
   SchoolProduct2,
   EcommerceProduct1,
@@ -497,6 +513,7 @@ export const sectionRegistry: Record<string, ComponentType<SectionProps>> = {
   RealEstateTestimonial2,
   RealEstateTestimonial3,
   RealEstateTestimonial4,
+  RealEstateTestimonial5,
   RealEstateTestimonialPage4,
   RealEstateTeamPage4,
   RealEstateTeamDetailPage4,
@@ -504,6 +521,7 @@ export const sectionRegistry: Record<string, ComponentType<SectionProps>> = {
   RealEstateAwards2: RealEstateAwards1,
   RealEstateAwards3,
   RealEstateBlog1,
+  RealEstateBlog5,
   RealEstateStats1,
   SchoolTestimonial1,
   SchoolTestimonial2,
@@ -515,6 +533,7 @@ export const sectionRegistry: Record<string, ComponentType<SectionProps>> = {
   RealEstateFooter2,
   RealEstateFooter3,
   RealEstateFooter4,
+  RealEstateFooter5,
   SchoolFooter1,
   SchoolFooter2,
   EcommerceFooter1,

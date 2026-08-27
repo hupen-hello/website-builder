@@ -2026,6 +2026,46 @@
               ]
             }
           }
+        },
+        "template-5": {
+          "shared": {
+            "Header": "RealEstateHeader5",
+            "Footer": "RealEstateFooter5"
+          },
+          "pages": {
+            "home": {
+              "components": [
+                {
+                  "key": "Banner",
+                  "component": "RealEstateBanner5"
+                },
+                {
+                  "key": "Features",
+                  "component": "RealEstateFeatures5"
+                },
+                {
+                  "key": "Product",
+                  "component": "RealEstateProduct5"
+                },
+                {
+                  "key": "Highlight",
+                  "component": "RealEstateHighlight5"
+                },
+                {
+                  "key": "LatestProjects",
+                  "component": "RealEstateLatestProjects5"
+                },
+                {
+                  "key": "Testimonial",
+                  "component": "RealEstateTestimonial5"
+                },
+                {
+                  "key": "Blog",
+                  "component": "RealEstateBlog5"
+                }
+              ]
+            }
+          }
         }
       },
       "sections": {
@@ -2453,6 +2493,62 @@
                   "href": "/template4/quote"
                 }
               ]
+            },
+            "RealEstateHeader5": {
+              "logo": "Daniel Aureon",
+              "logoImage": "/categories/realestate/template5/property_logo.webp",
+              "logoImageTitle": "Property Logo",
+              "contactPhone": "(555) 555-5555",
+              "accentColor": "#ff6b00",
+              "headerType": "sticky",
+              "headerBackgroundType": "solid",
+              "headerBackgroundColor": "#ffffff",
+              "headerTextColor": "#333333",
+              "menu": [
+                {
+                  "label": "Home",
+                  "href": "/"
+                },
+                {
+                  "label": "About",
+                  "href": "/about"
+                },
+                {
+                  "label": "Services",
+                  "href": "/services"
+                },
+                {
+                  "label": "Contact",
+                  "href": "/contact"
+                }
+              ],
+              "servicesNav": [
+                {
+                  "label": "KITCHEN",
+                  "icon": "kitchen",
+                  "href": "/services"
+                },
+                {
+                  "label": "BATHROOM",
+                  "icon": "bathroom",
+                  "href": "/services"
+                },
+                {
+                  "label": "OUTDOORS",
+                  "icon": "outdoors",
+                  "href": "/services"
+                },
+                {
+                  "label": "BALCONY",
+                  "icon": "balcony",
+                  "href": "/services"
+                },
+                {
+                  "label": "HOME OFFICE",
+                  "icon": "home-office",
+                  "href": "/services"
+                }
+              ]
             }
           }
         },
@@ -2677,6 +2773,20 @@
                   "href": "/"
                 }
               ]
+            },
+            "RealEstateBanner5": {
+              "accentColor": "#ff6b00",
+              "pretitle": "BUILDING SPACES. CREATING LIVES.",
+              "title": "Home Renovation & Construction",
+              "desc": "We bring pride and passion to every project that we undertake, with a professional team of designers, project managers and tradespeople.",
+              "backgroundImage": "/categories/realestate/template5/hero_worker.png",
+              "secondaryBtnText": "See our work",
+              "buttons": [
+                {
+                  "label": "Explore all services",
+                  "href": "/services"
+                }
+              ]
             }
           }
         },
@@ -2735,6 +2845,34 @@
                 }
               ],
               "accentColor": "#0a8296"
+            },
+            "RealEstateFeatures5": {
+              "accentColor": "#ff6b00",
+              "pretitle": "ABOUT US",
+              "title": "We Are",
+              "desc": "We are a full-service general contractor specializing in residential and commercial remodeling, renovations, and new construction. We have over 15 years of experience delivering top-notch projects for our clients.",
+              "learnMoreText": "LEARN MORE",
+              "learnMoreUrl": "/about",
+              "sideImage": "/categories/realestate/template5/bathroom_reno.png",
+              "sideImageTitle": "Interior",
+              "stats": [
+                {
+                  "value": "15+",
+                  "label": "Years Experience"
+                },
+                {
+                  "value": "95%",
+                  "label": "Client Satisfaction"
+                },
+                {
+                  "value": "520+",
+                  "label": "Projects Completed"
+                },
+                {
+                  "value": "35",
+                  "label": "Expert Team Members"
+                }
+              ]
             }
           }
         },
@@ -8709,6 +8847,36 @@
                   "image": "/categories/realestate/template4/unsplash-1de900b2.jpg"
                 }
               ]
+            },
+            "RealEstateTestimonial5": {
+              "accentColor": "#ff6b00",
+              "title": "What our clients say",
+              "testimonialItems": [
+                {
+                  "name": "Sarah Jenkins",
+                  "role": "Homeowner",
+                  "quote": "The team transformed our outdated kitchen into a modern masterpiece. Their attention to detail and professionalism was outstanding from start to finish.",
+                  "image": "/categories/realestate/template5/hero_worker.png"
+                },
+                {
+                  "name": "David Chen",
+                  "role": "Property Investor",
+                  "quote": "I've worked with many contractors, but this company is by far the most reliable. They finished the commercial renovation two weeks ahead of schedule.",
+                  "image": "/categories/realestate/template5/kitchen_reno.png"
+                },
+                {
+                  "name": "Emily Rodriguez",
+                  "role": "Restaurant Owner",
+                  "quote": "Our restaurant needed a complete overhaul, and they delivered beyond our expectations. The new design is stunning and perfectly captures our brand.",
+                  "image": "/categories/realestate/template5/bathroom_reno.png"
+                },
+                {
+                  "name": "Michael Harrison",
+                  "role": "Homeowner",
+                  "quote": "They built our dream home from the ground up. The craftsmanship is impeccable, and they were incredibly transparent about costs throughout.",
+                  "image": "/categories/realestate/template5/office_reno.png"
+                }
+              ]
             }
           }
         },
@@ -9053,6 +9221,41 @@
                 }
               ],
               "accentColor": "#0a8296"
+            },
+            "RealEstateBlog5": {
+              "accentColor": "#ff6b00",
+              "pretitle": "Latest News",
+              "title": "Our Latest Blogs",
+              "readMoreText": "Read More",
+              "blogItems": [
+                {
+                  "id": "top-10-interior-design-trends-for-2026",
+                  "title": "Top 10 Interior Design Trends for 2026",
+                  "image": "/categories/realestate/template5/kitchen_reno.png",
+                  "date": "Aug 10, 2026",
+                  "author": "Admin",
+                  "excerpt": "Discover the latest trends in interior design.",
+                  "href": "/blogs/top-10-interior-design-trends-for-2026"
+                },
+                {
+                  "id": "how-to-increase-your-property-value",
+                  "title": "How to Increase Your Property Value",
+                  "image": "/categories/realestate/template5/bathroom_reno.png",
+                  "date": "Aug 12, 2026",
+                  "author": "Admin",
+                  "excerpt": "Simple renovations that add massive value.",
+                  "href": "/blogs/how-to-increase-your-property-value"
+                },
+                {
+                  "id": "sustainable-architecture-innovations",
+                  "title": "Sustainable Architecture Innovations",
+                  "image": "/categories/realestate/template5/office_reno.png",
+                  "date": "Aug 15, 2026",
+                  "author": "Admin",
+                  "excerpt": "Building for the future with green tech.",
+                  "href": "/blogs/sustainable-architecture-innovations"
+                }
+              ]
             }
           }
         },
@@ -9100,7 +9303,7 @@
             "RealEstateContactFeatures4": {
               "features": [
                 {
-                  "id": "support", 
+                  "id": "support",
                   "icon": "Headphones",
                   "title": "Quick Support",
                   "description": "We reply to all inquiries within 24 hours."
@@ -10264,6 +10467,128 @@
                 {
                   "label": "Terms & Conditions",
                   "url": "/template4/terms"
+                }
+              ]
+            },
+            "RealEstateFooter5": {
+              "logo": "Daniel Aureon",
+              "desc": "We bring pride and passion to every project that we undertake, with a professional team of designers, project managers and tradespeople.",
+              "accentColor": "#ff6b00",
+              "contactLabel": "Contact",
+              "copyright": "© 2026 Daniel Aureon. All rights reserved.",
+              "footerColumns": [
+                {
+                  "title": "Company",
+                  "links": [
+                    {
+                      "label": "Home",
+                      "href": "/"
+                    },
+                    {
+                      "label": "About Us",
+                      "href": "/about"
+                    },
+                    {
+                      "label": "Services",
+                      "href": "/services"
+                    },
+                    {
+                      "label": "Properties",
+                      "href": "/properties"
+                    },
+                    {
+                      "label": "Gallery",
+                      "href": "/gallery"
+                    }
+                  ]
+                },
+                {
+                  "title": "Services",
+                  "links": [
+                    {
+                      "label": "Contact Us",
+                      "href": "/contact"
+                    },
+                    {
+                      "label": "Brochure",
+                      "href": "/brochure"
+                    },
+                    {
+                      "label": "Pricing Packages",
+                      "href": "/package"
+                    },
+                    {
+                      "label": "Our Team",
+                      "href": "/teams"
+                    },
+                    {
+                      "label": "Careers",
+                      "href": "/career"
+                    }
+                  ]
+                },
+                {
+                  "title": "Explore",
+                  "links": [
+                    {
+                      "label": "Blogs",
+                      "href": "/blogs"
+                    },
+                    {
+                      "label": "Testimonials",
+                      "href": "/testimonial"
+                    },
+                    {
+                      "label": "Awards",
+                      "href": "/awards"
+                    },
+                    {
+                      "label": "Partners",
+                      "href": "/partners"
+                    },
+                    {
+                      "label": "Get a Quote",
+                      "href": "/quote"
+                    }
+                  ]
+                }
+              ],
+              "footerContact": {
+                "address": "Broadway, New York,\nNY, United States",
+                "location": "Broadway, New York, NY, United States",
+                "phone": "(555) 555-5555",
+                "email": "contact@example.com"
+              },
+              "socialLinks": [
+                {
+                  "label": "f",
+                  "href": "#"
+                },
+                {
+                  "label": "X",
+                  "href": "#"
+                },
+                {
+                  "label": "O",
+                  "href": "#"
+                }
+              ],
+              "footerLegalLinks": [
+                {
+                  "label": "Terms & Conditions",
+                  "href": "/terms"
+                },
+                {
+                  "label": "Privacy Policy",
+                  "href": "/privacy-policy"
+                },
+                {
+                  "label": "Cookie Policy",
+                  "href": "/cookies-policy"
+                },
+                {
+                  "label": "Sitemap",
+                  "href": "/sitemap"
                 }
               ]
             }
@@ -13022,6 +13347,46 @@
                 "secondaryCtaLabel": "All projects",
                 "breadcrumbParentLabel": "Projects"
               }
+            },
+            "RealEstateLatestProjects5": {
+              "accentColor": "#ff6b00",
+              "title": "Our latest projects",
+              "tabs": [
+                "ALL",
+                "KITCHEN",
+                "BATHROOM",
+                "OUTDOORS",
+                "HOME OFFICE"
+              ],
+              "viewAllText": "View all projects",
+              "viewAllUrl": "/properties",
+              "projectItems": [
+                {
+                  "title": "Modern Villa",
+                  "image": "/categories/realestate/template5/kitchen_reno.png",
+                  "tab": "KITCHEN"
+                },
+                {
+                  "title": "Luxury Apartment",
+                  "image": "/categories/realestate/template5/bathroom_reno.png",
+                  "tab": "BATHROOM"
+                },
+                {
+                  "title": "Cozy Cottage",
+                  "image": "/categories/realestate/template5/office_reno.png",
+                  "tab": "HOME OFFICE"
+                },
+                {
+                  "title": "Penthouse Suite",
+                  "image": "/categories/realestate/template5/outdoors_reno.png",
+                  "tab": "OUTDOORS"
+                },
+                {
+                  "title": "Suburban Home",
+                  "image": "/categories/realestate/template5/hero_worker.png",
+                  "tab": "ALL"
+                }
+              ]
             }
           }
         },
@@ -14460,7 +14825,62 @@
           "variants": {
             "RealEstatePropertySearch1": {
               "title": "Ask Our Agents",
-              "desc": "Fill in the form below and one of our agents will contact you soon"
+              "desc": "Fill in the form below and one of our agents will contact you soon",
+              "formSubmitLabel": "Submit",
+              "accentColor": "#0a8296",
+              "formFields": [
+                {
+                  "label": "Interested In",
+                  "name": "interestedIn",
+                  "type": "select",
+                  "placeholder": "Select",
+                  "options": "Buying, Selling, Renting"
+                },
+                {
+                  "label": "Location",
+                  "name": "location",
+                  "type": "text",
+                  "placeholder": "Enter location"
+                },
+                {
+                  "label": "Property Type",
+                  "name": "propertyType",
+                  "type": "select",
+                  "placeholder": "Select type",
+                  "options": "House, Apartment, Villa"
+                },
+                {
+                  "label": "Price Range",
+                  "name": "priceRange",
+                  "type": "select",
+                  "placeholder": "Min - Max",
+                  "options": "Up to $1M, Up to $2M, Up to $5M"
+                },
+                {
+                  "label": "Name",
+                  "name": "name",
+                  "type": "text",
+                  "placeholder": "Your name"
+                },
+                {
+                  "label": "Email",
+                  "name": "email",
+                  "type": "email",
+                  "placeholder": "Your email"
+                },
+                {
+                  "label": "Phone",
+                  "name": "phone",
+                  "type": "tel",
+                  "placeholder": "Your phone"
+                },
+                {
+                  "label": "Additional Info",
+                  "name": "additionalInfo",
+                  "type": "text",
+                  "placeholder": "Any additional info"
+                }
+              ]
             }
           }
         },
@@ -14605,40 +15025,154 @@
                 }
               ],
               "stats": [
-                { "id": "beds", "icon": "Bed", "value": "{beds}", "label": "Bedrooms" },
-                { "id": "baths", "icon": "Bath", "value": "{baths}", "label": "Bathrooms" },
-                { "id": "sqft", "icon": "Square", "value": "{sqft}", "label": "Sq Ft" },
-                { "id": "garage", "icon": "Car", "value": "2", "label": "Garage" },
-                { "id": "pool", "icon": "Waves", "value": "Yes", "label": "Swimming Pool" },
-                { "id": "kitchen", "icon": "UtensilsCrossed", "value": "Yes", "label": "Modern Kitchen" }
+                {
+                  "id": "beds",
+                  "icon": "Bed",
+                  "value": "{beds}",
+                  "label": "Bedrooms"
+                },
+                {
+                  "id": "baths",
+                  "icon": "Bath",
+                  "value": "{baths}",
+                  "label": "Bathrooms"
+                },
+                {
+                  "id": "sqft",
+                  "icon": "Square",
+                  "value": "{sqft}",
+                  "label": "Sq Ft"
+                },
+                {
+                  "id": "garage",
+                  "icon": "Car",
+                  "value": "2",
+                  "label": "Garage"
+                },
+                {
+                  "id": "pool",
+                  "icon": "Waves",
+                  "value": "Yes",
+                  "label": "Swimming Pool"
+                },
+                {
+                  "id": "kitchen",
+                  "icon": "UtensilsCrossed",
+                  "value": "Yes",
+                  "label": "Modern Kitchen"
+                }
               ],
               "amenities": [
-                { "id": "ac", "label": "Air Conditioning" },
-                { "id": "heating", "label": "Central Heating" },
-                { "id": "smart", "label": "Smart Home System" },
-                { "id": "fireplace", "label": "Fireplace" },
-                { "id": "pool", "label": "Private Pool" },
-                { "id": "security", "label": "Home Security" },
-                { "id": "garden", "label": "Garden" },
-                { "id": "laundry", "label": "Laundry Room" },
-                { "id": "internet", "label": "High Speed Internet" }
+                {
+                  "id": "ac",
+                  "label": "Air Conditioning"
+                },
+                {
+                  "id": "heating",
+                  "label": "Central Heating"
+                },
+                {
+                  "id": "smart",
+                  "label": "Smart Home System"
+                },
+                {
+                  "id": "fireplace",
+                  "label": "Fireplace"
+                },
+                {
+                  "id": "pool",
+                  "label": "Private Pool"
+                },
+                {
+                  "id": "security",
+                  "label": "Home Security"
+                },
+                {
+                  "id": "garden",
+                  "label": "Garden"
+                },
+                {
+                  "id": "laundry",
+                  "label": "Laundry Room"
+                },
+                {
+                  "id": "internet",
+                  "label": "High Speed Internet"
+                }
               ],
               "overviewItems": [
-                { "id": "id", "label": "Property ID:", "value": "SE12345" },
-                { "id": "type", "label": "Property Type:", "value": "Villa / House" },
-                { "id": "status", "label": "Status:", "value": "For Sale" },
-                { "id": "beds", "label": "Bedrooms:", "value": "{beds}" },
-                { "id": "baths", "label": "Bathrooms:", "value": "{baths}" },
-                { "id": "area", "label": "Area:", "value": "{sqft} Sq Ft" },
-                { "id": "lot", "label": "Lot Size:", "value": "7,500 Sq Ft" },
-                { "id": "year", "label": "Year Built:", "value": "2022" },
-                { "id": "garage", "label": "Garage:", "value": "2 Cars" }
+                {
+                  "id": "id",
+                  "label": "Property ID:",
+                  "value": "SE12345"
+                },
+                {
+                  "id": "type",
+                  "label": "Property Type:",
+                  "value": "Villa / House"
+                },
+                {
+                  "id": "status",
+                  "label": "Status:",
+                  "value": "For Sale"
+                },
+                {
+                  "id": "beds",
+                  "label": "Bedrooms:",
+                  "value": "{beds}"
+                },
+                {
+                  "id": "baths",
+                  "label": "Bathrooms:",
+                  "value": "{baths}"
+                },
+                {
+                  "id": "area",
+                  "label": "Area:",
+                  "value": "{sqft} Sq Ft"
+                },
+                {
+                  "id": "lot",
+                  "label": "Lot Size:",
+                  "value": "7,500 Sq Ft"
+                },
+                {
+                  "id": "year",
+                  "label": "Year Built:",
+                  "value": "2022"
+                },
+                {
+                  "id": "garage",
+                  "label": "Garage:",
+                  "value": "2 Cars"
+                }
               ],
               "formFields": [
-                { "label": "Your Name", "name": "name", "type": "text", "placeholder": "Your Name" },
-                { "label": "Email Address", "name": "email", "type": "email", "placeholder": "Email Address" },
-                { "label": "Phone Number", "name": "phone", "type": "tel", "placeholder": "Phone Number" },
-                { "label": "Message", "name": "message", "type": "textarea", "placeholder": "I am interested in this property...", "fullWidth": true }
+                {
+                  "label": "Your Name",
+                  "name": "name",
+                  "type": "text",
+                  "placeholder": "Your Name"
+                },
+                {
+                  "label": "Email Address",
+                  "name": "email",
+                  "type": "email",
+                  "placeholder": "Email Address"
+                },
+                {
+                  "label": "Phone Number",
+                  "name": "phone",
+                  "type": "tel",
+                  "placeholder": "Phone Number"
+                },
+                {
+                  "label": "Message",
+                  "name": "message",
+                  "type": "textarea",
+                  "placeholder": "I am interested in this property...",
+                  "fullWidth": true
+                }
               ],
               "accentColor": "#0a8296"
             }
@@ -14946,12 +15480,30 @@
                   "title": "Home",
                   "icon": "Home",
                   "links": [
-                    { "label": "Home Page", "href": "/" },
-                    { "label": "Get a Quote", "href": "/template4/quote" },
-                    { "label": "Featured Properties", "href": "/template4/properties" },
-                    { "label": "Why Choose Us", "href": "/template4/about" },
-                    { "label": "Testimonials", "href": "/template4/testimonials" },
-                    { "label": "Latest News", "href": "/template4/blog" }
+                    {
+                      "label": "Home Page",
+                      "href": "/"
+                    },
+                    {
+                      "label": "Get a Quote",
+                      "href": "/template4/quote"
+                    },
+                    {
+                      "label": "Featured Properties",
+                      "href": "/template4/properties"
+                    },
+                    {
+                      "label": "Why Choose Us",
+                      "href": "/template4/about"
+                    },
+                    {
+                      "label": "Testimonials",
+                      "href": "/template4/testimonials"
+                    },
+                    {
+                      "label": "Latest News",
+                      "href": "/template4/blog"
+                    }
                   ]
                 },
                 {
@@ -14959,13 +15511,34 @@
                   "title": "About Us",
                   "icon": "User",
                   "links": [
-                    { "label": "Our Company", "href": "/template4/about" },
-                    { "label": "Our Mission", "href": "/template4/mission" },
-                    { "label": "Our Vision", "href": "/template4/vision" },
-                    { "label": "Our Team", "href": "/template4/team" },
-                    { "label": "Gallery", "href": "/template4/gallery" },
-                    { "label": "Our Partners", "href": "/template4/partners" },
-                    { "label": "Awards", "href": "/template4/awards" }
+                    {
+                      "label": "Our Company",
+                      "href": "/template4/about"
+                    },
+                    {
+                      "label": "Our Mission",
+                      "href": "/template4/mission"
+                    },
+                    {
+                      "label": "Our Vision",
+                      "href": "/template4/vision"
+                    },
+                    {
+                      "label": "Our Team",
+                      "href": "/template4/team"
+                    },
+                    {
+                      "label": "Gallery",
+                      "href": "/template4/gallery"
+                    },
+                    {
+                      "label": "Our Partners",
+                      "href": "/template4/partners"
+                    },
+                    {
+                      "label": "Awards",
+                      "href": "/template4/awards"
+                    }
                   ]
                 },
                 {
@@ -14973,12 +15546,30 @@
                   "title": "Services",
                   "icon": "Building2",
                   "links": [
-                    { "label": "All Services", "href": "/template4/services" },
-                    { "label": "Pricing Plans", "href": "/template4/pricing" },
-                    { "label": "Property Management", "href": "/template4/services" },
-                    { "label": "Consulting", "href": "/template4/services" },
-                    { "label": "Investment Advisory", "href": "/template4/services" },
-                    { "label": "Property Valuation", "href": "/template4/services" }
+                    {
+                      "label": "All Services",
+                      "href": "/template4/services"
+                    },
+                    {
+                      "label": "Pricing Plans",
+                      "href": "/template4/pricing"
+                    },
+                    {
+                      "label": "Property Management",
+                      "href": "/template4/services"
+                    },
+                    {
+                      "label": "Consulting",
+                      "href": "/template4/services"
+                    },
+                    {
+                      "label": "Investment Advisory",
+                      "href": "/template4/services"
+                    },
+                    {
+                      "label": "Property Valuation",
+                      "href": "/template4/services"
+                    }
                   ]
                 },
                 {
@@ -14986,13 +15577,34 @@
                   "title": "Industries",
                   "icon": "Factory",
                   "links": [
-                    { "label": "Real Estate Developers", "href": "/template4/industries" },
-                    { "label": "Corporate Clients", "href": "/template4/industries" },
-                    { "label": "Investors", "href": "/template4/industries" },
-                    { "label": "Retail & Hospitality", "href": "/template4/industries" },
-                    { "label": "Healthcare", "href": "/template4/industries" },
-                    { "label": "Education", "href": "/template4/industries" },
-                    { "label": "Government", "href": "/template4/industries" }
+                    {
+                      "label": "Real Estate Developers",
+                      "href": "/template4/industries"
+                    },
+                    {
+                      "label": "Corporate Clients",
+                      "href": "/template4/industries"
+                    },
+                    {
+                      "label": "Investors",
+                      "href": "/template4/industries"
+                    },
+                    {
+                      "label": "Retail & Hospitality",
+                      "href": "/template4/industries"
+                    },
+                    {
+                      "label": "Healthcare",
+                      "href": "/template4/industries"
+                    },
+                    {
+                      "label": "Education",
+                      "href": "/template4/industries"
+                    },
+                    {
+                      "label": "Government",
+                      "href": "/template4/industries"
+                    }
                   ]
                 },
                 {
@@ -15000,11 +15612,26 @@
                   "title": "Case Study",
                   "icon": "FileText",
                   "links": [
-                    { "label": "Completed Projects", "href": "/template4/projects" },
-                    { "label": "Ongoing Projects", "href": "/template4/projects" },
-                    { "label": "Client Success Stories", "href": "/template4/testimonials" },
-                    { "label": "Project Gallery", "href": "/template4/gallery" },
-                    { "label": "Our Impact", "href": "/template4/about" }
+                    {
+                      "label": "Completed Projects",
+                      "href": "/template4/projects"
+                    },
+                    {
+                      "label": "Ongoing Projects",
+                      "href": "/template4/projects"
+                    },
+                    {
+                      "label": "Client Success Stories",
+                      "href": "/template4/testimonials"
+                    },
+                    {
+                      "label": "Project Gallery",
+                      "href": "/template4/gallery"
+                    },
+                    {
+                      "label": "Our Impact",
+                      "href": "/template4/about"
+                    }
                   ]
                 },
                 {
@@ -15012,12 +15639,30 @@
                   "title": "Blog",
                   "icon": "Edit",
                   "links": [
-                    { "label": "Market Insights", "href": "/template4/blog" },
-                    { "label": "Buying Guide", "href": "/template4/blog" },
-                    { "label": "Selling Guide", "href": "/template4/blog" },
-                    { "label": "Investment Tips", "href": "/template4/blog" },
-                    { "label": "Company News", "href": "/template4/blog" },
-                    { "label": "Industry Trends", "href": "/template4/blog" }
+                    {
+                      "label": "Market Insights",
+                      "href": "/template4/blog"
+                    },
+                    {
+                      "label": "Buying Guide",
+                      "href": "/template4/blog"
+                    },
+                    {
+                      "label": "Selling Guide",
+                      "href": "/template4/blog"
+                    },
+                    {
+                      "label": "Investment Tips",
+                      "href": "/template4/blog"
+                    },
+                    {
+                      "label": "Company News",
+                      "href": "/template4/blog"
+                    },
+                    {
+                      "label": "Industry Trends",
+                      "href": "/template4/blog"
+                    }
                   ]
                 },
                 {
@@ -15025,11 +15670,26 @@
                   "title": "Contact Us",
                   "icon": "Phone",
                   "links": [
-                    { "label": "Get In Touch", "href": "/template4/contact" },
-                    { "label": "Our Office", "href": "/template4/contact" },
-                    { "label": "Careers", "href": "/template4/careers" },
-                    { "label": "FAQs", "href": "/template4/faq" },
-                    { "label": "Support", "href": "/template4/enquiry" }
+                    {
+                      "label": "Get In Touch",
+                      "href": "/template4/contact"
+                    },
+                    {
+                      "label": "Our Office",
+                      "href": "/template4/contact"
+                    },
+                    {
+                      "label": "Careers",
+                      "href": "/template4/careers"
+                    },
+                    {
+                      "label": "FAQs",
+                      "href": "/template4/faq"
+                    },
+                    {
+                      "label": "Support",
+                      "href": "/template4/enquiry"
+                    }
                   ]
                 },
                 {
@@ -15037,13 +15697,34 @@
                   "title": "Resources",
                   "icon": "Download",
                   "links": [
-                    { "label": "Brochures", "href": "/template4/brochure" },
-                    { "label": "Privacy Policy", "href": "/template4/privacy" },
-                    { "label": "Terms & Conditions", "href": "/template4/terms" },
-                    { "label": "Disclaimer", "href": "/template4/disclaimer" },
-                    { "label": "Refund Policy", "href": "/template4/refund-policy" },
-                    { "label": "Cookies Policy", "href": "/template4/cookie-policy" },
-                    { "label": "Sitemap", "href": "/template4/sitemap" }
+                    {
+                      "label": "Brochures",
+                      "href": "/template4/brochure"
+                    },
+                    {
+                      "label": "Privacy Policy",
+                      "href": "/template4/privacy"
+                    },
+                    {
+                      "label": "Terms & Conditions",
+                      "href": "/template4/terms"
+                    },
+                    {
+                      "label": "Disclaimer",
+                      "href": "/template4/disclaimer"
+                    },
+                    {
+                      "label": "Refund Policy",
+                      "href": "/template4/refund-policy"
+                    },
+                    {
+                      "label": "Cookies Policy",
+                      "href": "/template4/cookie-policy"
+                    },
+                    {
+                      "label": "Sitemap",
+                      "href": "/template4/sitemap"
+                    }
                   ]
                 }
               ],
@@ -15972,6 +16653,66 @@
               "buttonText": "GET IN TOUCH",
               "buttonLink": "/template4/contact",
               "accentColor": "#0a8296"
+            }
+          }
+        },
+        "Product": {
+          "variants": {
+            "RealEstateProduct5": {
+              "accentColor": "#ff6b00",
+              "title": "Our Services",
+              "detailBasePath": "/services",
+              "productItems": [
+                {
+                  "id": "kitchen",
+                  "title": "Kitchen",
+                  "image": "/categories/realestate/template5/kitchen_reno.png"
+                },
+                {
+                  "id": "bathroom",
+                  "title": "Bathroom",
+                  "image": "/categories/realestate/template5/bathroom_reno.png"
+                },
+                {
+                  "id": "outdoors",
+                  "title": "Outdoors",
+                  "image": "/categories/realestate/template5/outdoors_reno.png"
+                },
+                {
+                  "id": "balcony",
+                  "title": "Balcony",
+                  "image": "/categories/realestate/template5/outdoors_reno.png"
+                },
+                {
+                  "id": "home-office",
+                  "title": "Home Office",
+                  "image": "/categories/realestate/template5/office_reno.png"
+                }
+              ]
+            }
+          }
+        },
+        "Highlight": {
+          "variants": {
+            "RealEstateHighlight5": {
+              "accentColor": "#ff6b00",
+              "title": "How it works",
+              "sideImage": "/categories/realestate/template5/hero_worker.png",
+              "sideImageTitle": "Worker",
+              "steps": [
+                {
+                  "title": "Send a request",
+                  "desc": "Contact us with your project details and requirements."
+                },
+                {
+                  "title": "Take measurements",
+                  "desc": "Our experts will visit your site for precise measurements and planning."
+                },
+                {
+                  "title": "Approve budget",
+                  "desc": "We provide a detailed estimate for your approval."
+                }
+              ]
             }
           }
         }

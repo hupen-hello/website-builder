@@ -1,81 +1,161 @@
 "use client";
 
-import React from "react";
 import type { SectionProps } from "../../../types/section";
+import { getAccentStyle } from "../../../lib/accentStyle";
+
+type SearchField = {
+  label: string;
+  name?: string;
+  type?: "text" | "email" | "tel" | "textarea" | "select";
+  placeholder?: string;
+  options?: string;
+};
+
+const defaultFields: SearchField[] = [
+  {
+    label: "Interested In",
+    name: "interestedIn",
+    type: "select",
+    placeholder: "Select",
+    options: "Buying, Selling, Renting",
+  },
+  {
+    label: "Location",
+    name: "location",
+    type: "text",
+    placeholder: "Enter location",
+  },
+  {
+    label: "Property Type",
+    name: "propertyType",
+    type: "select",
+    placeholder: "Select type",
+    options: "House, Apartment, Villa",
+  },
+  {
+    label: "Price Range",
+    name: "priceRange",
+    type: "select",
+    placeholder: "Min - Max",
+    options: "Up to $1M, Up to $2M, Up to $5M",
+  },
+  { label: "Name", name: "name", type: "text", placeholder: "Your name" },
+  { label: "Email", name: "email", type: "email", placeholder: "Your email" },
+  { label: "Phone", name: "phone", type: "tel", placeholder: "Your phone" },
+  {
+    label: "Additional Info",
+    name: "additionalInfo",
+    type: "text",
+    placeholder: "Any additional info",
+  },
+];
+
+const parseOptions = (value?: string) =>
+  (value ?? "")
+    .split(",")
+    .map((item) => item.trim())
+    .filter(Boolean);
+
+const inputClassName =
+  "w-full text-[14.5px] text-gray-500 border border-gray-200 bg-white shadow-sm h-[46px] rounded-md px-3 placeholder:text-gray-400 focus:outline-none focus:ring-2 focus:ring-[var(--accent)]";
 
 export default function PropertySearch1({ data = {} }: SectionProps) {
-  const title = data.title || "Ask Our Agents";
-  const desc = data.desc || "Fill in the form below and one of our agents will contact you soon";
+  const title = String(data.title || "Ask Our Agents");
+  const desc = String(
+    data.desc ||
+      "Fill in the form below and one of our agents will contact you soon",
+  );
+  const submitLabel = String(data.formSubmitLabel || "Submit");
+  const fields = Array.isArray(data.formFields) && data.formFields.length
+    ? (data.formFields as SearchField[])
+    : defaultFields;
+
+  const handleSubmit = (event: React.FormEvent) => {
+    event.preventDefault();
+  };
 
   return (
-    <section className="relative z-30 -mt-24 pt-8 pb-2 md:pt-12 md:pb-4">
-      <div className="container mx-auto px-4 lg:px-8 max-w-7xl">
-        <div className="bg-white rounded-xl shadow-[0_10px_40px_-15px_rgba(0,0,0,0.1)] p-8 md:p-12 w-full mx-auto border border-gray-100">
-          <div className="text-center mb-10">
-            <h2 className="text-[28px] font-extrabold uppercase tracking-wide mb-4 text-[#101820]">{title}</h2>
-            <div className="w-10 h-[3px] bg-[#0a8296] mx-auto mb-5" />
-            <p className="text-gray-500 text-[15px]">{desc}</p>
+    <section
+      className="relative z-30 -mt-24 pt-8 pb-2 md:pt-12 md:pb-4"
+      style={getAccentStyle(data.accentColor as string | undefined)}
+      data-editor-section-label="propertySearch"
+      data-editor-fields="accentColor title desc formSubmitLabel formFields"
+    >
+      <div className="container mx-auto max-w-7xl px-4 lg:px-8">
+        <div className="mx-auto w-full rounded-xl border border-gray-100 bg-white p-8 shadow-[0_10px_40px_-15px_rgba(0,0,0,0.1)] md:p-12">
+          <div className="mb-10 text-center">
+            <h2
+              className="mb-4 text-[28px] font-extrabold tracking-wide text-[#101820] uppercase"
+              data-editor-field="title"
+            >
+              {title}
+            </h2>
+            <div className="mx-auto mb-5 h-[3px] w-10 bg-[var(--accent,#0a8296)]" />
+            <p className="text-[15px] text-gray-500" data-editor-field="desc">
+              {desc}
+            </p>
           </div>
 
-          <form className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-x-6 gap-y-7">
-            <div className="space-y-2.5">
-              <label className="text-[14px] font-bold text-[#101820]">Interested In</label>
-              <select className="w-full text-[14.5px] text-gray-500 border border-gray-200 bg-white shadow-sm h-[46px] rounded-md px-3">
-                <option value="">Select</option>
-                <option value="buy">Buying</option>
-                <option value="sell">Selling</option>
-                <option value="rent">Renting</option>
-              </select>
-            </div>
+          <form
+            className="grid grid-cols-1 gap-x-6 gap-y-7 md:grid-cols-2 lg:grid-cols-4"
+            onSubmit={handleSubmit}
+          >
+            {fields.map((field) => {
+              const options = parseOptions(field.options);
+              const isWide = field.type === "textarea";
 
-            <div className="space-y-2.5">
-              <label className="text-[14px] font-bold text-[#101820]">Location</label>
-              <input type="text" placeholder="Enter location" className="w-full text-[14.5px] text-gray-500 border border-gray-200 bg-white shadow-sm h-[46px] rounded-md px-3 placeholder:text-gray-400" />
-            </div>
+              return (
+                <div
+                  key={field.name ?? field.label}
+                  className={`space-y-2.5 ${isWide ? "lg:col-span-2" : ""}`}
+                >
+                  <label
+                    className="text-[14px] font-bold text-[#101820]"
+                    data-editor-field="label"
+                  >
+                    {field.label}
+                  </label>
+                  {field.type === "select" ? (
+                    <select className={inputClassName}>
+                      <option value="">
+                        {field.placeholder ?? "Select"}
+                      </option>
+                      {options.map((option) => (
+                        <option key={option} value={option}>
+                          {option}
+                        </option>
+                      ))}
+                    </select>
+                  ) : field.type === "textarea" ? (
+                    <textarea
+                      placeholder={field.placeholder}
+                      rows={3}
+                      className="w-full rounded-md border border-gray-200 bg-white px-3 py-2 text-[14.5px] text-gray-500 shadow-sm placeholder:text-gray-400 focus:ring-2 focus:ring-[var(--accent)] focus:outline-none"
+                    />
+                  ) : (
+                    <input
+                      type={
+                        field.type === "email"
+                          ? "email"
+                          : field.type === "tel"
+                            ? "tel"
+                            : "text"
+                      }
+                      placeholder={field.placeholder}
+                      className={inputClassName}
+                    />
+                  )}
+                </div>
+              );
+            })}
 
-            <div className="space-y-2.5">
-              <label className="text-[14px] font-bold text-[#101820]">Property Type</label>
-              <select className="w-full text-[14.5px] text-gray-500 border border-gray-200 bg-white shadow-sm h-[46px] rounded-md px-3">
-                <option value="">Select type</option>
-                <option value="house">House</option>
-                <option value="apartment">Apartment</option>
-                <option value="villa">Villa</option>
-              </select>
-            </div>
-
-            <div className="space-y-2.5">
-              <label className="text-[14px] font-bold text-[#101820]">Price Range</label>
-              <select className="w-full text-[14.5px] text-gray-500 border border-gray-200 bg-white shadow-sm h-[46px] rounded-md px-3">
-                <option value="">Min - Max</option>
-                <option value="1M">Up to $1M</option>
-                <option value="2M">Up to $2M</option>
-                <option value="5M">Up to $5M</option>
-              </select>
-            </div>
-
-            <div className="space-y-2.5">
-              <label className="text-[14px] font-bold text-[#101820]">Name</label>
-              <input type="text" placeholder="Your name" className="w-full text-[14.5px] text-gray-500 border border-gray-200 bg-white shadow-sm h-[46px] rounded-md px-3 placeholder:text-gray-400" />
-            </div>
-
-            <div className="space-y-2.5">
-              <label className="text-[14px] font-bold text-[#101820]">Email</label>
-              <input type="email" placeholder="Your email" className="w-full text-[14.5px] text-gray-500 border border-gray-200 bg-white shadow-sm h-[46px] rounded-md px-3 placeholder:text-gray-400" />
-            </div>
-
-            <div className="space-y-2.5">
-              <label className="text-[14px] font-bold text-[#101820]">Phone</label>
-              <input type="tel" placeholder="Your phone" className="w-full text-[14.5px] text-gray-500 border border-gray-200 bg-white shadow-sm h-[46px] rounded-md px-3 placeholder:text-gray-400" />
-            </div>
-
-            <div className="space-y-2.5">
-              <label className="text-[14px] font-bold text-[#101820]">Additional Info</label>
-              <input type="text" placeholder="Any additional info" className="w-full text-[14.5px] text-gray-500 border border-gray-200 bg-white shadow-sm h-[46px] rounded-md px-3 placeholder:text-gray-400" />
-            </div>
-
-            <div className="lg:col-span-4 flex justify-center mt-8">
-              <button type="submit" className="bg-[#0a8296] hover:bg-[#076473] w-full max-w-[220px] h-[46px] text-[14px] rounded uppercase font-bold tracking-wider text-white shadow-md transition-colors">
-                Submit
+            <div className="mt-8 flex justify-center lg:col-span-4">
+              <button
+                type="submit"
+                className="h-[46px] w-full max-w-[220px] rounded bg-[var(--accent,#0a8296)] text-[14px] font-bold tracking-wider text-white uppercase shadow-md transition-colors hover:opacity-90"
+                data-editor-field="formSubmitLabel"
+              >
+                {submitLabel}
               </button>
             </div>
           </form>

@@ -237,6 +237,7 @@ const componentContentFieldsByVariant: Record<string, string[]> = {
   "PropertyProcess-1": ["pretitle", "title", "desc", "steps", "button"],
   "InvestmentOpportunities-1": ["pretitle", "title", "desc", "items", "button"],
   "Contact-1": ["pretitle", "title", "desc", "backgroundImage", "backgroundImageTitle", "formFields", "formSubmitLabel", "successMessage"],
+  "PropertySearch-1": ["accentColor", "title", "desc", "formSubmitLabel", "formFields"],
   "About-1": ["pretitle", "title", "desc", "backgroundImage", "backgroundImageTitle", "buttons"],
   "About-2": ["pretitle", "title", "subtitle", "desc", "backgroundImage", "backgroundImageTitle", "sideImage", "sideImageTitle", "philosophyTitle", "philosophyDesc", "buttons"],
   "AboutPage-1": ["pretitle", "title", "subtitle", "desc", "desc2", "sideImage", "sideImageTitle", "philosophyTitle", "philosophyDesc", "buttons"],
@@ -325,6 +326,25 @@ const componentContentFieldsByVariant: Record<string, string[]> = {
   "RealEstateCtaBanner1": ["title", "callLabel", "phoneNumber", "buttonText", "buttonLink"],
   "RealEstateSitemap1": ["pretitle", "title", "desc", "groups"],
   "RealEstateSitemapPage4": ["accentColor", "title", "description", "groups"],
+  "RealEstatePropertySearch1": ["accentColor", "title", "desc", "formSubmitLabel", "formFields"],
+  "RealEstateHeader5": ["accentColor", "logoImage", "logoImageTitle", "contactPhone", "menu", "servicesNav"],
+  "Header-5": ["accentColor", "logoImage", "logoImageTitle", "contactPhone", "menu", "servicesNav"],
+  "RealEstateFooter5": ["accentColor", "logo", "desc", "footerColumns", "footerContact", "socialLinks", "footerLegalLinks", "copyright", "contactLabel"],
+  "Footer-5": ["accentColor", "logo", "desc", "footerColumns", "footerContact", "socialLinks", "footerLegalLinks", "copyright", "contactLabel"],
+  "RealEstateBanner5": ["accentColor", "pretitle", "title", "desc", "backgroundImage", "buttons", "secondaryBtnText"],
+  "Banner-5": ["accentColor", "pretitle", "title", "desc", "backgroundImage", "buttons", "secondaryBtnText"],
+  "RealEstateFeatures5": ["accentColor", "pretitle", "title", "desc", "learnMoreText", "learnMoreUrl", "sideImage", "stats"],
+  "Features-5": ["accentColor", "pretitle", "title", "desc", "learnMoreText", "learnMoreUrl", "sideImage", "stats"],
+  "RealEstateProduct5": ["accentColor", "title", "productItems", "detailBasePath"],
+  "Product-5": ["accentColor", "title", "productItems", "detailBasePath"],
+  "RealEstateHighlight5": ["accentColor", "title", "sideImage", "steps"],
+  "Highlight-5": ["accentColor", "title", "sideImage", "steps"],
+  "RealEstateLatestProjects5": ["accentColor", "title", "tabs", "projectItems", "viewAllText", "viewAllUrl"],
+  "LatestProjects-5": ["accentColor", "title", "tabs", "projectItems", "viewAllText", "viewAllUrl"],
+  "RealEstateTestimonial5": ["accentColor", "title", "testimonialItems"],
+  "Testimonial-5": ["accentColor", "title", "testimonialItems"],
+  "RealEstateBlog5": ["accentColor", "pretitle", "title", "blogItems", "readMoreText"],
+  "Blog-5": ["accentColor", "pretitle", "title", "blogItems", "readMoreText"],
   "RealEstateServicePage1": ["pretitle", "title", "desc", "subtitle", "sideImage", "sideImageTitle", "productSectionTitle", "productSlides"],
   "RealEstateGalleryPage1": ["pretitle", "title", "desc", "galleryItems"],
   "RealEstateProject1": ["pretitle", "title", "desc", "projectItems", "tabs"],
@@ -411,6 +431,94 @@ const innerPageContentDefaultsByVariant: Record<string, SectionData> = {
   RealEstateCareerPage1: {
     jobsPretitle: "Open positions",
     jobsTitle: "Find your next role at HAUS Group.",
+  },
+  "PropertySearch-1": {
+    title: "Ask Our Agents",
+    desc: "Fill in the form below and one of our agents will contact you soon",
+    formSubmitLabel: "Submit",
+    accentColor: "#0a8296",
+    formFields: [
+      {
+        label: "Interested In",
+        name: "interestedIn",
+        type: "select",
+        placeholder: "Select",
+        options: "Buying, Selling, Renting",
+      },
+      {
+        label: "Location",
+        name: "location",
+        type: "text",
+        placeholder: "Enter location",
+      },
+      {
+        label: "Property Type",
+        name: "propertyType",
+        type: "select",
+        placeholder: "Select type",
+        options: "House, Apartment, Villa",
+      },
+      {
+        label: "Price Range",
+        name: "priceRange",
+        type: "select",
+        placeholder: "Min - Max",
+        options: "Up to $1M, Up to $2M, Up to $5M",
+      },
+      { label: "Name", name: "name", type: "text", placeholder: "Your name" },
+      { label: "Email", name: "email", type: "email", placeholder: "Your email" },
+      { label: "Phone", name: "phone", type: "tel", placeholder: "Your phone" },
+      {
+        label: "Additional Info",
+        name: "additionalInfo",
+        type: "text",
+        placeholder: "Any additional info",
+      },
+    ],
+  },
+  RealEstatePropertySearch1: {
+    title: "Ask Our Agents",
+    desc: "Fill in the form below and one of our agents will contact you soon",
+    formSubmitLabel: "Submit",
+    accentColor: "#0a8296",
+    formFields: [
+      {
+        label: "Interested In",
+        name: "interestedIn",
+        type: "select",
+        placeholder: "Select",
+        options: "Buying, Selling, Renting",
+      },
+      {
+        label: "Location",
+        name: "location",
+        type: "text",
+        placeholder: "Enter location",
+      },
+      {
+        label: "Property Type",
+        name: "propertyType",
+        type: "select",
+        placeholder: "Select type",
+        options: "House, Apartment, Villa",
+      },
+      {
+        label: "Price Range",
+        name: "priceRange",
+        type: "select",
+        placeholder: "Min - Max",
+        options: "Up to $1M, Up to $2M, Up to $5M",
+      },
+      { label: "Name", name: "name", type: "text", placeholder: "Your name" },
+      { label: "Email", name: "email", type: "email", placeholder: "Your email" },
+      { label: "Phone", name: "phone", type: "tel", placeholder: "Your phone" },
+      {
+        label: "Additional Info",
+        name: "additionalInfo",
+        type: "text",
+        placeholder: "Any additional info",
+      },
+    ],
   },
   RealEstateContactPage1: {
     contactPretitle: "Reach our advisors",
@@ -556,6 +664,44 @@ const isPropertyCatalogSection = (sectionType: string) =>
   sectionType === "Listing" ||
   sectionType === "Rent" ||
   sectionType === "PropertyCatalog";
+const defaultPropertySearchFormFields = [
+  {
+    label: "Interested In",
+    name: "interestedIn",
+    type: "select",
+    placeholder: "Select",
+    options: "Buying, Selling, Renting",
+  },
+  {
+    label: "Location",
+    name: "location",
+    type: "text",
+    placeholder: "Enter location",
+  },
+  {
+    label: "Property Type",
+    name: "propertyType",
+    type: "select",
+    placeholder: "Select type",
+    options: "House, Apartment, Villa",
+  },
+  {
+    label: "Price Range",
+    name: "priceRange",
+    type: "select",
+    placeholder: "Min - Max",
+    options: "Up to $1M, Up to $2M, Up to $5M",
+  },
+  { label: "Name", name: "name", type: "text", placeholder: "Your name" },
+  { label: "Email", name: "email", type: "email", placeholder: "Your email" },
+  { label: "Phone", name: "phone", type: "tel", placeholder: "Your phone" },
+  {
+    label: "Additional Info",
+    name: "additionalInfo",
+    type: "text",
+    placeholder: "Any additional info",
+  },
+];
 const defaultCareerFormFields = [
   { label: "Full name", name: "fullName", type: "text", placeholder: "Your full name" },
   { label: "Email", name: "email", type: "email", placeholder: "you@example.com" },
@@ -582,6 +728,7 @@ const cardCollectionFields = new Set([
   "contactInfo",
   "subjects",
   "formFields",
+  "servicesNav",
   "contactMethods",
   "highlights",
   "categories",
@@ -626,6 +773,7 @@ const visibleCardFieldsByCollection: Record<string, string[]> = {
   blogPosts: ["image", "badge", "category", "title", "date", "author", "excerpt", "description", "body"],
   contactInfo: ["icon", "title", "content"],
   subjects: ["value", "label"],
+  servicesNav: ["label", "icon", "href"],
   formFields: ["label", "name", "type", "placeholder", "icon", "options"],
   contactMethods: ["icon", "label"],
   highlights: ["icon", "title", "description"],
@@ -1057,6 +1205,7 @@ const userManageableCollectionFields = new Set([
   "contactInfo",
   "subjects",
   "formFields",
+  "servicesNav",
   "contactMethods",
   "highlights",
   "stats",
@@ -1961,6 +2110,30 @@ export default function EditSectionModal({
       };
     }
 
+    if (
+      activeVariant === "RealEstatePropertySearch1" ||
+      activeVariant === "PropertySearch-1"
+    ) {
+      return {
+        ...editorData,
+        title:
+          typeof editorData.title === "string"
+            ? editorData.title
+            : "Ask Our Agents",
+        desc:
+          typeof editorData.desc === "string"
+            ? editorData.desc
+            : "Fill in the form below and one of our agents will contact you soon",
+        formSubmitLabel:
+          typeof editorData.formSubmitLabel === "string"
+            ? editorData.formSubmitLabel
+            : "Submit",
+        formFields: Array.isArray(editorData.formFields)
+          ? editorData.formFields
+          : defaultPropertySearchFormFields,
+      };
+    }
+
     if (activeVariant === "RealEstateCareerPage1") {
       return {
         ...editorData,
@@ -2033,8 +2206,7 @@ export default function EditSectionModal({
     innerPageContentDefaultsByVariant[activeVariant] ?? {},
   );
   const activeComponentContentFields =
-    isPageSection &&
-      (mappedComponentContentFields || defaultInnerPageFields.length)
+    mappedComponentContentFields || defaultInnerPageFields.length
       ? Array.from(
         new Set([
           ...(mappedComponentContentFields ??
@@ -2109,9 +2281,8 @@ export default function EditSectionModal({
     const storedValue =
       activeGenericData?.[field as keyof SectionData];
 
-    // IMPORTANT:
-    // Collections must always use actual saved section data,
-    // never defaults / subsection fieldValues.
+    // Use saved collections when present. If a collection was never saved
+    // (older templates), keep editor defaults so add/delete UI can appear.
     if (Array.isArray(storedValue)) {
       return [field, storedValue] as const;
     }
@@ -3016,6 +3187,11 @@ export default function EditSectionModal({
         name: "field",
         type: "text",
         placeholder: "Enter value",
+      },
+      servicesNav: {
+        label: "New service",
+        icon: "kitchen",
+        href: "/services",
       },
       contactMethods: {
         id: `method-${Date.now()}`,
